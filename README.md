@@ -1,10 +1,56 @@
+<p align="center">
+  <a href="https://organicchemistryalpha.com/"><img src="media/organic-chemistry-alpha-banner.svg" width="1600" alt="Organic Chemistry Alpha — przejdź do witryny"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc"><img src="media/ocamol-mainnet.webp" width="960" alt="Organic Chemistry Alpha Coin — film o emisji OCAMOL na Solana Mainnet"></a>
+</p>
+
+<details>
+<summary>Odtwórz film o emisji OCAMOL na Solana Mainnet (8 s)</summary>
+
+https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc
+
+[Pobierz film o OCAMOL](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide/raw/refs/heads/main/alphacoin-banner.mp4)
+
+</details>
+
+<p align="center">
+  <a href="https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide"><img src="media/alphacoin-avatar.webp" width="384" alt="Złota moneta OCAMOL z atomem"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/93b951bf-2a3a-4285-83f1-c748f69da0e4"><img src="media/oca-universal-store-engine-en.webp" width="1152" alt="Universal Store Engine — English presentation, 18 industry profiles"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/7bf79034-387e-486b-a8ec-1d1ca386b05a"><img src="media/oca-universal-store-engine-pl.webp" width="1152" alt="Uniwersalny silnik sklepu — polska prezentacja, 18 profili branżowych"></a>
+</p>
+
+### OCA Market Atlas · Polski
+
+<p align="center">
+  <a href="https://github.com/Organic-Chemistry-Alpha/oca-market-atlas/releases/download/v1.0.0/OCA-Market-Atlas-demo-PL.mp4"><img src="media/atlas-pl.webp" width="1152" alt="Pełna prezentacja Market Atlas po polsku, odtwarzana w pętli. Kliknij, aby pobrać MP4."></a>
+</p>
+
+[Film MP4 po polsku · 2 min 10 s](https://github.com/Organic-Chemistry-Alpha/oca-market-atlas/releases/download/v1.0.0/OCA-Market-Atlas-demo-PL.mp4)
+
+### OCA Market Atlas · English
+
+<p align="center">
+  <a href="https://github.com/Organic-Chemistry-Alpha/oca-market-atlas/blob/main/media/OCA-Market-Atlas-demo-EN.mp4"><img src="media/atlas-en.webp" width="1152" alt="Full English presentation of Market Atlas on repeat. Click to open the MP4."></a>
+</p>
+
+[English MP4 · 2 min 10 s](https://github.com/Organic-Chemistry-Alpha/oca-market-atlas/blob/main/media/OCA-Market-Atlas-demo-EN.mp4)
+
 # OCA Market Atlas
 
 Panel operacyjny WooCommerce dla właściciela sklepu. Wybierz kraj na mapie, zobacz produkty i sprzedaż, sprawdź dostawę i metody płatności, obsłuż zwrot lub sprawdź numer VAT UE. Atlas współpracuje z OCA Universal Store Engine i może działać również w samodzielnym sklepie WooCommerce.
 
-[![Odtwórz prezentację OCA Market Atlas](media/demo.jpg)](https://github.com/Organic-Chemistry-Alpha/oca-market-atlas/releases/download/v1.0.0/OCA-Market-Atlas-demo-PL.mp4)
 
-**[Pobierz wtyczkę WordPress 1.0.0](https://github.com/Organic-Chemistry-Alpha/oca-market-atlas/releases/download/v1.0.0/oca-market-atlas-1.0.0.zip)** · **[Film PL, 2 min 10 s](https://github.com/Organic-Chemistry-Alpha/oca-market-atlas/releases/download/v1.0.0/OCA-Market-Atlas-demo-PL.mp4)** · [Pliki wydania](https://github.com/Organic-Chemistry-Alpha/oca-market-atlas/releases/tag/v1.0.0)
+**[Pobierz wtyczkę WordPress 1.0.0](https://github.com/Organic-Chemistry-Alpha/oca-market-atlas/releases/download/v1.0.0/oca-market-atlas-1.0.0.zip)** · [Pliki wydania](https://github.com/Organic-Chemistry-Alpha/oca-market-atlas/releases/tag/v1.0.0) · **[Pełna wycena agencyjna](WYCENA.md)**
+
+Szacowany koszt odtworzenia wtyczki przez polską firmę wynosi **85 000 zł netto** w wariancie bazowym (340 h × 250 zł/h). Z dwujęzyczną prezentacją i publikacją na dwóch istniejących witrynach budżet bazowy wynosi **90 000 zł netto**. Instalator jest bezpłatny.
 
 ## Instalacja i pierwszy przebieg
 
