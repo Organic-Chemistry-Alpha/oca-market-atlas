@@ -45,6 +45,8 @@ https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc
 
 # OCA Market Atlas
 
+[Licencja GPL-2.0-or-later](LICENSE) · [Autorstwo i licencje zewnętrzne](NOTICES.md) · [Sumy kontrolne](SHA256SUMS) · [Spis plików źródłowych](SOURCE.md)
+
 Panel operacyjny WooCommerce dla właściciela sklepu. Wybierz kraj na mapie, zobacz produkty i sprzedaż, sprawdź dostawę i metody płatności, obsłuż zwrot lub sprawdź numer VAT UE. Atlas współpracuje z OCA Universal Store Engine i może działać również w samodzielnym sklepie WooCommerce.
 
 
